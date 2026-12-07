@@ -36,9 +36,9 @@ Requirements
 # Installation
 
 Clone the repository:
-
+```bash
 git clone https://github.com/Bey297/jpy.git
-
+```
 Enter the project directory:
 
 cd jpy
