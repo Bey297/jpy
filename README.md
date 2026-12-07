@@ -1,8 +1,9 @@
-JPy - JSON Processor
+# JPy - JSON Processor
 
 JPy is a lightweight command-line JSON processor written in Python. It allows you to read, access, modify, filter, and manipulate JSON data directly from your terminal.
 
-Developed by Bebey Raksabayha
+Developed by: 
+# Bebey Raksabayha
 Bogor, West Java, Indonesia.
 
 ---
@@ -32,21 +33,21 @@ Requirements
 
 ---
 
-Installation
+# Installation
 
 Clone the repository:
 
-git clone https://github.com/USERNAME/JPy.git
+git clone https://github.com/Bey297/jpy.git
 
 Enter the project directory:
 
-cd JPy
+cd jpy
 
 Run the installer:
 
 sh install.sh
 
-After installation, JPy can be used from any directory.
+After installation, jpy can be used from any directory.
 
 Check the installation:
 
@@ -54,7 +55,7 @@ jpy --help
 
 ---
 
-Usage
+# Usage
 
 Basic syntax:
 
@@ -70,7 +71,7 @@ jpy --help
 
 ---
 
-Supported Functions
+# Supported Functions
 
 1. READ
 
@@ -159,7 +160,7 @@ jpy films.json '.[0] | {judul,tahun}'
 
 Automatic Saving
 
-JPy automatically saves changes to the original JSON file when using modification functions.
+jpy automatically saves changes to the original JSON file when using modification functions.
 
 Operation| Behavior
 READ| Display data
@@ -193,7 +194,7 @@ JPy is a lightweight JSON processor inspired by jq. It does not support all jq s
 
 ---
 
-Author
+# Author
 
 Bebey Raksabayha
 
